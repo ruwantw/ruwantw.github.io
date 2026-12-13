@@ -1,3 +1,14 @@
+- date: 2026-12-03
+  inline: true
+  related_posts: false
+  content: |
+    I am serving as the satellite chair and local chair for the [14th International Conference on Knowledge Capture (K-CAP 2027)](https://www.k-cap.org/2027/), taking place September 13-15, 2027, at Carnegie Mellon University in Pittsburgh, USA.
+
+- date: 2026-11-01
+  inline: true
+  related_posts: false
+  content: Our paper [REMM: Revisable Embodied Memory for Manipulation](https://arxiv.org/pdf/2610.12710) has been accepted at [Learn@Deploy](https://learn-at-deploy.github.io/). (<span style="color: var(--global-highlight-color);"><em>Best Poster Award</em></span>)
+
 - date: 2026-09-04
   inline: true
   related_posts: false
