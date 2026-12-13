@@ -184,13 +184,12 @@
 
     <!-- Links/Buttons -->
     <div class="links">
-      {% if entry.granted %}
-        <span class="award granted btn btn-sm z-depth-0">Granted</span>
-      {% endif %}
       {% if entry.award %}
-        <a class="award btn btn-sm z-depth-0" role="button">
-          {%- if entry.award_name %}{{ entry.award_name }}{% else %}Awarded{% endif -%}
-        </a>
+        {% unless entry.granted %}
+          <a class="award btn btn-sm z-depth-0" role="button">
+            {%- if entry.award_name %}{{ entry.award_name }}{% else %}Awarded{% endif -%}
+          </a>
+        {% endunless %}
       {% endif %}
       {% if entry.abstract %}
         <a class="abstract btn btn-sm z-depth-0" role="button">Abs</a>
@@ -249,6 +248,11 @@
       {% endif %}
       {% if entry.website %}
         <a href="{{ entry.website }}" class="btn btn-sm z-depth-0" role="button">Website</a>
+      {% endif %}
+      {% if entry.granted and entry.award %}
+        <a class="award btn btn-sm z-depth-0 granted" role="button">
+          {{- entry.award_name | default: 'Granted' -}}
+        </a>
       {% endif %}
     </div>
     {% if site.enable_publication_badges %}
