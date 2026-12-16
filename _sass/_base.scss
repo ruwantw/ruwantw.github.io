@@ -801,8 +801,11 @@ footer.sticky-bottom {
             border-color: var(--global-theme-color);
           }
         }
-        a.award.btn {
-          border-color: var(--global-highlight-color);
+        a.award.btn:not(.granted),
+        a.award.btn:not(.granted):hover {
+          color: #fff !important;
+          background-color: var(--global-highlight-color);
+          border-color: var(--global-highlight-color) !important;
         }
         a.award.btn.granted,
         a.award.btn.granted:hover {

@@ -2,13 +2,13 @@
   inline: true
   related_posts: false
   content: |
-    I am serving as the satellite and local chair for the [14th International Conference on Knowledge Capture (K-CAP 2027)](https://www.k-cap.org/2027/), taking place September 13-15, 2027, at Carnegie Mellon University in Pittsburgh, USA.
+    I am serving as the  <strong>satellite and local chair</strong> for the [14th International Conference on Knowledge Capture (K-CAP 2027)](https://www.k-cap.org/2027/), taking place September 13-15, 2027, at Carnegie Mellon University in Pittsburgh, USA.
 
 - date: 2026-11-01
   inline: true
   related_posts: false
   content: |
-    Our paper [REMM: Revisable Embodied Memory for Manipulation](https://arxiv.org/pdf/2610.12710) won the <span style="color: #821700;"><strong>Best Poster Award</strong></span> at the Learn@Deploy workshop at [CoRL 2026](https://www.corl.org/).
+    Our paper [REMM: Revisable Embodied Memory for Manipulation](https://arxiv.org/pdf/2610.12710) won the <strong style="color: #821700;">Best Poster Award 🏆</strong> at the Learn@Deploy workshop at [CoRL 2026](https://www.corl.org/).
 
 - date: 2026-09-04
   inline: true
@@ -21,7 +21,7 @@
   inline: true
   related_posts: false
   content: |
-    I am serving as lead organizer for the First Workshop on [Embodied Neuro-Symbolic AI for Reliable and Safe Robotics (ReS AI)](https://embodied-nesy.github.io/) at [IROS 2026](https://2026.ieee-iros.org/). We welcome contributions on a broad range of topics, including neuro-symbolic AI, cognitive robotics, representation learning, and reasoning.
+    I am serving as <strong>lead organizer</strong> for the First Workshop on [Embodied Neuro-Symbolic AI for Reliable and Safe Robotics (ReS AI)](https://embodied-nesy.github.io/) at [IROS 2026](https://2026.ieee-iros.org/). We welcome contributions on a broad range of topics, including neuro-symbolic AI, cognitive robotics, representation learning, and reasoning.
 
 - date: 2025-09-01
   inline: true
