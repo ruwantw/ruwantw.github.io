@@ -8,7 +8,7 @@
   inline: true
   related_posts: false
   content: |
-    Our paper [REMM: Revisable Embodied Memory for Manipulation](https://arxiv.org/pdf/2610.12710) won the <strong style="color: var(--global-highlight-color);">Best Poster Award 🏆</strong> at the Learn@Deploy workshop at [CoRL 2026](https://www.corl.org/).
+    Our paper [REMM: Revisable Embodied Memory for Manipulation](https://arxiv.org/pdf/2610.12710) won the <strong style="color: var(--global-highlight-color);">Best Poster Award 🏆</strong> at the [Learn@Deploy](https://learn-at-deploy.github.io/) workshop at [CoRL 2026](https://www.corl.org/).
 
 - date: 2026-09-04
   inline: true
