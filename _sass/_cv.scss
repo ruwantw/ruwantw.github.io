@@ -77,20 +77,19 @@ div.container-links {
   margin-bottom: 0.5rem;
 }
 
-.cv-lead-organizer {
-  color: var(--global-theme-color);
-}
-
 .cv-lead-organizer-label {
   display: inline-block;
   margin-left: 0.5rem;
-  font-size: 0.62rem;
+  padding: 0.1rem 0.45rem;
+  border: 1px solid var(--global-theme-color);
+  border-radius: 999px;
+  color: var(--global-theme-color);
+  font-size: 0.65rem;
   font-style: normal;
   font-weight: 600;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  color: var(--global-text-color);
-  opacity: 0.8;
+  line-height: 1.2;
+  vertical-align: middle;
+  white-space: nowrap;
 }
 
 /*****************************
