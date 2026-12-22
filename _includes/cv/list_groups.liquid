@@ -27,6 +27,10 @@
                     {{ item.name }}
                   {% endif %}
                 </b>
+                {% if item.role %}
+                  <br>
+                  <span class="list-group-role">{{ item.role }}</span>
+                {% endif %}
               </td>
               {% if item.level %}
                 <td class="list-group-level">{{ item.level }}</td>

@@ -145,6 +145,11 @@ td.list-group-name {
   padding-top: 0.12rem;
   padding-bottom: 0.12rem;
 
+  .list-group-role {
+    color: var(--global-text-color-light);
+    font-size: 0.75rem;
+  }
+
   a {
     color: var(--global-text-color);
 
