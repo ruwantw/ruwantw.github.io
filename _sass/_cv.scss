@@ -144,6 +144,16 @@ td.list-group-name {
   font-size: 0.86rem;
   padding-top: 0.12rem;
   padding-bottom: 0.12rem;
+
+  a {
+    color: var(--global-text-color);
+
+    &:hover,
+    &:focus-visible {
+      color: var(--global-theme-color);
+      text-decoration: underline;
+    }
+  }
 }
 
 td.list-group-level {

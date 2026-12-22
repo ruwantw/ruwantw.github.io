@@ -88,10 +88,6 @@
 - title: Services
   type: list_groups
   contents:
-    - category: Organizing Committee Member
-      items:
-        - name: The International Conference on Knowledge Capture (K-CAP) 2027
-          url: https://www.k-cap.org/2027/
     - category: Program Committee Member
       items:
         - name: AAAI 2027
@@ -148,6 +144,10 @@
         - name: AAAI 2020
           school: New York, USA
           url: https://aaai.org/conference/aaai/aaai-20/
+    - category: Organizing Committee Member
+      items:
+        - name: The International Conference on Knowledge Capture (K-CAP) 2027
+          url: https://www.k-cap.org/2027/
 
 
 - title: Grant Writing
