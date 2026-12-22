@@ -88,38 +88,66 @@
 - title: Services
   type: list_groups
   contents:
+    - category: Organizing Committee Member
+      items:
+        - name: The International Conference on Knowledge Capture (K-CAP) 2027
+          url: https://www.k-cap.org/2027/
     - category: Program Committee Member
       items:
         - name: AAAI 2027
+          url: https://aaai.org/conference/aaai/aaai-27/
         - name: AAAI 2026
+          url: https://aaai.org/conference/aaai/aaai-26/
         - name: NeSy 2026
+          url: https://2026.nesyconf.org/
         - name: CausalNeSy 2026
+          url: https://sites.google.com/view/causalnesy2026
         - name: IJCAI 2025
+          url: https://2025.ijcai.org/
         - name: ISWC 2021
+          url: https://iswc2021.semanticweb.org/
         - name: K-iL 2021
+          url: https://aiisc.ai/KiL2021/
         - name: KiML 2020
+          url: https://aiisc.ai/KiML2020/
         - name: The Web Conference (WWW) 2018
+          url: https://archives.iw3c2.org/www2018/
     - category: Reviewer
       items:
+        - name: RSS 2027
+          url: https://roboticsconference.org/
         - name: CoRL 2026
+          url: https://www.corl.org/
         - name: IROS 2026
+          url: https://2026.ieee-iros.org/
         - name: IEEE Transactions on Neural Networks and Learning Systems
+          url: https://cis.ieee.org/publications/t-neural-networks-and-learning-systems
         - name: CIKM 2020
+          url: https://cikm2020.org/
         - name: The Web Conference 2020
+          url: https://archives.iw3c2.org/www2020/
         - name: ICWSM 2018
+          url: https://www.icwsm.org/2018/
         - name: IEEE Internet Computing
+          url: https://www.computer.org/csdl/magazine/ic
         - name: AAAI 2023
+          url: https://aaai-23.aaai.org/
         - name: ACL 2020
+          url: https://2020.aclweb.org/
     - category: Student Volunteer
       items:
         - name: COLING 2025
           school: Abu Dhabi, UAE
+          url: https://coling2025.org/
         - name: ISWC 2024
           school: Baltimore, USA
+          url: https://iswc2024.semanticweb.org/
         - name: ACL 2023
           school: Toronto, Canada
+          url: https://2023.aclweb.org/
         - name: AAAI 2020
           school: New York, USA
+          url: https://aaai.org/conference/aaai/aaai-20/
 
 
 - title: Grant Writing
